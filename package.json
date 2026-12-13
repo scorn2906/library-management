@@ -1,0 +1,20 @@
+{
+  "name": "kmplus",
+  "version": "1.0.0",
+  "description": "Library Management CLI System",
+  "main": "dist/src/main.js",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/main.js",
+    "test": "tsc && node --test \"dist/test/**/*.spec.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
